@@ -59,4 +59,4 @@
 |`id` | integer | not null, primary key|
 |`userId`| integer | not null, foreign key|
 |`trainerId`| integer| not null, foreign key|
-![Test Image 2](“”)
+
