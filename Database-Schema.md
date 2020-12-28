@@ -59,5 +59,4 @@
 |`id` | integer | not null, primary key|
 |`userId`| integer | not null, foreign key|
 |`trainerId`| integer| not null, foreign key|
-
-![](file:///C:/Users/klein/OneDrive/Pictures/database%20schema.png)
+![Test Image 2](“”)
