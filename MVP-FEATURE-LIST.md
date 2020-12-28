@@ -1,4 +1,4 @@
-# 1. Create and search restaurants
+# 1. Create and search trainers
 * create a new trainer
 * search for trainers that already exist 
 # 2. Reservations
